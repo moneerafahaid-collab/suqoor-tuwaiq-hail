@@ -13,10 +13,19 @@ const I18N = {
     brand: "صقور طويق",
     nav_label: "القائمة الرئيسية",
     nav_about: "من نحن",
+    nav_partnerships: "شراكات",
     nav_achievements: "إنجازاتنا",
     nav_members: "الأعضاء",
     nav_contact: "تواصل معنا",
     tiktok: "تيك توك صقور طويق",
+    linkedin_company: "لينكدإن صقور طويق",
+    partnership: "تعاون وشراكة",
+    partnership_hint: "تواصلوا معنا للشراكة او التعاونات عبر الإيميل أو لينكدإن.",
+    partnership_email: "إيميل الشراكة",
+    partnership_linkedin: "لينكدإن الفريق",
+    partnerships_title: "شراكات تصنع الأثر",
+    partnerships_lead:
+      "يفتح فريق صقور طويق حائل النسائية أبوابها للشراكات والتعاونات المثمرة مع الجهات والمؤسسات والمبادرات، إيمانًا منا بأن الابتكار يبدأ بتكامل الأفكار، وأن العمل المشترك يصنع فرصًا أكبر وأثرًا أبقى. نرحّب بكل شراكة تجمعنا على الطموح، وتحوّل الأفكار إلى إنجازات.",
     hero_label: "مقدمة الفريق",
     logo_alt: "شعار صقور طويق حائل",
     hero_title: "نحلق فوق القمم",
@@ -26,11 +35,11 @@ const I18N = {
     about_lead:
       "فريق من المهندسات يجمعنا الطموح والشغف، ونحوّل التحديات إلى إنجازات. نهتم بالبرمجة وتحليل البيانات وحل المشكلات وتطوير الحلول التقنية وبناء الاستراتيجيات، ونؤمن بأن الابتكار يبدأ بفكرة ويكبر بالشغف ويتحقق بالعمل الجماعي ليصنع أثرًا يدوم.",
     fact_location: "المقر",
-    fact_location_value: "حائل، المملكة العربية السعودية",
+    fact_location_value: "غرفة حائل التجارية، حائل، المملكة العربية السعودية",
     fact_experience: "الخبرات",
     fact_experience_value: "أكثر من ٩ سنوات مجتمعة",
     fact_focus: "التخصص",
-    fact_focus_value: "تطوير · منصات · بيانات · استراتيجيات · KPIs · برمجة · أردوينو · تحول رقمي",
+    fact_focus_value: "تطوير · منصات · واجهات · بيانات · استراتيجيات · KPIs · برمجة · أنظمة مدمجة · أردوينو · درون · شبكات · تقنيات الكموم · جودة برمجيات · وكلاء أذكياء · تحول رقمي · محتوى · إعلام · تواصل رقمي",
     achievements_lead: "مسيرة عملية في الواجهات الحكومية، الهيكلة التقنية، والابتكار.",
     ach1_title: "بناء واجهات حكومية",
     ach1_desc: "تصميم وتطوير واجهات رقمية لمشاريع حكومية.",
@@ -71,6 +80,7 @@ const I18N = {
     name_falak: "فلك سعد الدهام",
     name_anfal: "أنفال غانم الركاد",
     name_tala: "تالا المرمش",
+    name_tarfah: "ترفه ثامر الشمري",
     spec_munira: "علوم حاسب",
     spec_nouf: "مهندسة حاسب",
     spec_mona: "علوم حاسب",
@@ -78,6 +88,7 @@ const I18N = {
     spec_falak: "هندسة برمجيات",
     spec_anfal: "هندسة برمجيات",
     spec_tala: "هندسة شبكات واتصالات",
+    spec_tarfah: "الإعلام",
     duty_munira: "مهندسة تطوير أنظمة برمجية | متخصصة في شبكات وتقنيات الكموم",
     duty_nouf: "مهندسة أنظمة مدمجة",
     duty_mona: "مهندسة واجهات ومحللة بيانات",
@@ -85,6 +96,7 @@ const I18N = {
     duty_falak: "مراجعة ومدققة جودة البرمجيات",
     duty_anfal: "كتابة محتوى، تطوير مواقع ويب بلغة HTML",
     duty_tala: "تطوير الأفكار، علاقات اجتماعية",
+    duty_tarfah: "صناعة المحتوى الإعلامي، وإدارة التواصل الرقمي، والتغطيات الإعلامية للمشاريع التقنية",
     contacts_munira: "وسائل التواصل لمنيرة",
     contacts_nouf: "وسائل التواصل لنوف",
     contacts_mona: "وسائل التواصل لمنى",
@@ -92,6 +104,7 @@ const I18N = {
     contacts_falak: "وسائل التواصل لفلك",
     contacts_anfal: "وسائل التواصل لأنفال",
     contacts_tala: "وسائل التواصل لتالا",
+    contacts_tarfah: "وسائل التواصل لترفه",
     contact_lead: "اضغطوا على الأيقونة للتواصل مباشرة.",
     footer_name: "صقور طويق حائل",
     short_munira: "منيرة",
@@ -101,6 +114,7 @@ const I18N = {
     short_falak: "فلك",
     short_anfal: "أنفال",
     short_tala: "تالا",
+    short_tarfah: "ترفه",
     action_call: "اتصال ب{name}",
     action_email: "إيميل {name}",
     action_linkedin: "لينكدإن {name}",
@@ -117,10 +131,19 @@ const I18N = {
     brand: "Tuwaiq Falcons",
     nav_label: "Main menu",
     nav_about: "About",
+    nav_partnerships: "Partnerships",
     nav_achievements: "Achievements",
     nav_members: "Members",
     nav_contact: "Contact",
     tiktok: "Tuwaiq Falcons on TikTok",
+    linkedin_company: "Tuwaiq Falcons on LinkedIn",
+    partnership: "Partnerships",
+    partnership_hint: "Reach us for partnerships or collaborations by email or LinkedIn.",
+    partnership_email: "Partnership email",
+    partnership_linkedin: "Team LinkedIn",
+    partnerships_title: "Partnerships that create impact",
+    partnerships_lead:
+      "The Tuwaiq Falcons Hail women's team opens its doors to fruitful partnerships and collaborations with organizations, institutions, and initiatives. We believe innovation begins when ideas come together, and that working jointly creates greater opportunities and a more lasting impact. We welcome every partnership that unites us around ambition and turns ideas into achievements.",
     hero_label: "Team introduction",
     logo_alt: "Tuwaiq Falcons Hail logo",
     hero_title: "We soar above the peaks",
@@ -130,11 +153,11 @@ const I18N = {
     about_lead:
       "We are a team of engineers united by ambition and passion, turning challenges into achievements. We focus on programming, data analysis, problem-solving, technical solutions, and strategy. We believe innovation starts with an idea, grows with passion, and is realized through teamwork to make a lasting impact.",
     fact_location: "Location",
-    fact_location_value: "Hail, Saudi Arabia",
+    fact_location_value: "Hail Chamber of Commerce, Hail, Saudi Arabia",
     fact_experience: "Experience",
     fact_experience_value: "More than 9 years combined",
     fact_focus: "Focus",
-    fact_focus_value: "Development · Platforms · Data · Strategy · KPIs · Programming · Arduino · Digital transformation",
+    fact_focus_value: "Development · Platforms · Interfaces · Data · Strategy · KPIs · Programming · Embedded systems · Arduino · Drones · Networks · Quantum technologies · Software quality · AI agents · Digital transformation · Content · Media · Digital communications",
     achievements_lead: "A practical journey in government interfaces, technical restructuring, and innovation.",
     ach1_title: "Building government interfaces",
     ach1_desc: "Designing and developing digital interfaces for government projects.",
@@ -176,6 +199,7 @@ const I18N = {
     name_falak: "Falak Saad Al-Daham",
     name_anfal: "Anfal Ghanem Al-Rakad",
     name_tala: "Tala Al-Mermesh",
+    name_tarfah: "Tarfah Thamer Al-Shammari",
     spec_munira: "Computer science",
     spec_nouf: "Computer engineer",
     spec_mona: "Computer science",
@@ -183,6 +207,7 @@ const I18N = {
     spec_falak: "Software engineering",
     spec_anfal: "Software engineering",
     spec_tala: "Networks and communications engineering",
+    spec_tarfah: "Media",
     duty_munira: "Software systems development engineer | Specialist in networks and quantum technologies",
     duty_nouf: "Embedded systems engineer",
     duty_mona: "Interface engineer and data analyst",
@@ -190,6 +215,7 @@ const I18N = {
     duty_falak: "Software quality reviewer and auditor",
     duty_anfal: "Content writing, HTML web development",
     duty_tala: "Idea development, social relations",
+    duty_tarfah: "Media content creation, digital communications management, and media coverage of technical projects",
     contacts_munira: "Munira contact options",
     contacts_nouf: "Nouf contact options",
     contacts_mona: "Mona contact options",
@@ -197,6 +223,7 @@ const I18N = {
     contacts_falak: "Falak contact options",
     contacts_anfal: "Anfal contact options",
     contacts_tala: "Tala contact options",
+    contacts_tarfah: "Tarfah contact options",
     contact_lead: "Tap an icon to reach us directly.",
     footer_name: "Tuwaiq Falcons Hail",
     short_munira: "Munira",
@@ -206,6 +233,7 @@ const I18N = {
     short_falak: "Falak",
     short_anfal: "Anfal",
     short_tala: "Tala",
+    short_tarfah: "Tarfah",
     action_call: "Call {name}",
     action_email: "Email {name}",
     action_linkedin: "LinkedIn — {name}",
@@ -275,6 +303,46 @@ if (langToggle) {
     localStorage.setItem(LANG_KEY, next);
     applyLanguage(next);
   });
+}
+
+const partnershipMenu = document.querySelector("#partnership-menu");
+const partnershipSection = document.querySelector("#partnerships");
+const partnershipMark = document.querySelector("#partnerships-mark");
+
+if (partnershipMenu) {
+  document.addEventListener("click", (event) => {
+    if (!partnershipMenu.contains(event.target) && !partnershipMark?.contains(event.target)) {
+      partnershipMenu.removeAttribute("open");
+    }
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      partnershipMenu.removeAttribute("open");
+    }
+  });
+  partnershipMenu.querySelectorAll('a[href="#partnerships"]').forEach((link) => {
+    link.addEventListener("click", () => partnershipMenu.removeAttribute("open"));
+  });
+}
+
+if (partnershipMark && partnershipMenu) {
+  partnershipMark.addEventListener("click", () => {
+    const willOpen = !partnershipMenu.hasAttribute("open");
+    partnershipMenu.toggleAttribute("open", willOpen);
+    if (willOpen) {
+      document.querySelector("#partnership-trigger")?.focus();
+    }
+  });
+}
+
+if ("IntersectionObserver" in window && partnershipMenu && partnershipSection) {
+  const partnershipObserver = new IntersectionObserver(
+    (entries) => {
+      partnershipMenu.classList.toggle("is-current", entries.some((entry) => entry.isIntersecting));
+    },
+    { threshold: 0.4 }
+  );
+  partnershipObserver.observe(partnershipSection);
 }
 
 if (year) {

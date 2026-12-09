@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="assets/logo.png?v=2" type="image/png" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
@@ -53,6 +53,12 @@
       <path d="M2 12h20"/>
       <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
     </symbol>
+    <symbol id="icon-handshake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+      <circle cx="9" cy="7" r="4"/>
+      <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+      <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+    </symbol>
   </svg>
 
   <div class="grain" aria-hidden="true"></div>
@@ -65,6 +71,7 @@
     <div class="header-end">
       <nav class="nav" data-i18n-aria="nav_label">
         <a href="#about" data-i18n="nav_about">من نحن</a>
+        <a href="#partnerships" data-i18n="nav_partnerships">شراكات</a>
         <a href="#achievements" data-i18n="nav_achievements">إنجازاتنا</a>
         <a href="#members" data-i18n="nav_members">الأعضاء</a>
         <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
@@ -73,6 +80,30 @@
         <svg><use href="#icon-globe"></use></svg>
         <span class="lang-code">EN</span>
       </button>
+      <details class="header-menu" id="partnership-menu">
+        <summary class="icon-btn" id="partnership-trigger" title="تعاون وشراكة" aria-label="تعاون وشراكة" aria-controls="partnerships" data-i18n-aria="partnership" data-i18n-title="partnership">
+          <svg><use href="#icon-handshake"></use></svg>
+        </summary>
+        <div class="header-menu-panel">
+          <p class="header-menu-title" data-i18n="partnership">تعاون وشراكة</p>
+          <p class="header-menu-hint" data-i18n="partnership_hint">تواصلوا معنا للشراكة او التعاونات عبر الإيميل أو لينكدإن.</p>
+          <a class="header-menu-link" href="#partnerships" data-i18n-aria="partnerships_title" aria-label="شراكات تصنع الأثر">
+            <svg><use href="#icon-handshake"></use></svg>
+            <span data-i18n="partnerships_title">شراكات تصنع الأثر</span>
+          </a>
+          <a class="header-menu-link" href="mailto:tuwaiq.falcons@gmail.com" data-i18n-aria="partnership_email" aria-label="إيميل الشراكة">
+            <svg><use href="#icon-mail"></use></svg>
+            <span>tuwaiq.falcons@gmail.com</span>
+          </a>
+          <a class="header-menu-link" href="https://www.linkedin.com/company/falcons-tuwaiq/" target="_blank" rel="noopener noreferrer" data-i18n-aria="partnership_linkedin" aria-label="لينكدإن الفريق">
+            <svg><use href="#icon-linkedin"></use></svg>
+            <span data-i18n="partnership_linkedin">لينكدإن الفريق</span>
+          </a>
+        </div>
+      </details>
+      <a class="icon-btn" href="https://www.linkedin.com/company/falcons-tuwaiq/" target="_blank" rel="noopener noreferrer" title="لينكدإن" aria-label="لينكدإن صقور طويق" data-i18n-aria="linkedin_company" data-i18n-title="linkedin_company">
+        <svg><use href="#icon-linkedin"></use></svg>
+      </a>
       <a class="icon-btn header-tiktok" href="https://www.tiktok.com/@tuwaiq.falcons" target="_blank" rel="noopener noreferrer" title="تيك توك" aria-label="تيك توك صقور طويق" data-i18n-aria="tiktok" data-i18n-title="tiktok">
         <svg><use href="#icon-tiktok"></use></svg>
       </a>
@@ -108,7 +139,7 @@
         <dl class="facts">
           <div>
             <dt data-i18n="fact_location">المقر</dt>
-            <dd data-i18n="fact_location_value">حائل، المملكة العربية السعودية</dd>
+            <dd data-i18n="fact_location_value">غرفة حائل التجارية، حائل، المملكة العربية السعودية</dd>
           </div>
           <div>
             <dt data-i18n="fact_experience">الخبرات</dt>
@@ -116,9 +147,35 @@
           </div>
           <div>
             <dt data-i18n="fact_focus">التخصص</dt>
-            <dd data-i18n="fact_focus_value">تطوير · منصات · بيانات · استراتيجيات · KPIs · برمجة · أردوينو · تحول رقمي</dd>
+            <dd data-i18n="fact_focus_value">تطوير · منصات · واجهات · بيانات · استراتيجيات · KPIs · برمجة · أنظمة مدمجة · أردوينو · درون · شبكات · تقنيات الكموم · جودة برمجيات · وكلاء أذكياء · تحول رقمي · محتوى · إعلام · تواصل رقمي</dd>
           </div>
         </dl>
+      </div>
+    </section>
+
+    <section id="partnerships" class="section partnerships">
+      <div class="section-inner">
+        <div class="partnerships-card">
+          <div class="partnerships-head">
+            <button type="button" class="icon-btn partnerships-mark" id="partnerships-mark" title="تعاون وشراكة" aria-label="تعاون وشراكة" aria-controls="partnership-menu" data-i18n-aria="partnership" data-i18n-title="partnership">
+              <svg><use href="#icon-handshake"></use></svg>
+            </button>
+            <div>
+              <h2 data-i18n="partnerships_title">شراكات تصنع الأثر</h2>
+              <p class="section-lead" data-i18n="partnerships_lead">يفتح فريق صقور طويق حائل النسائية أبوابها للشراكات والتعاونات المثمرة مع الجهات والمؤسسات والمبادرات، إيمانًا منا بأن الابتكار يبدأ بتكامل الأفكار، وأن العمل المشترك يصنع فرصًا أكبر وأثرًا أبقى. نرحّب بكل شراكة تجمعنا على الطموح، وتحوّل الأفكار إلى إنجازات.</p>
+            </div>
+          </div>
+          <div class="partnerships-actions">
+            <a class="btn btn-primary" href="mailto:tuwaiq.falcons@gmail.com">
+              <svg><use href="#icon-mail"></use></svg>
+              <span>tuwaiq.falcons@gmail.com</span>
+            </a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/company/falcons-tuwaiq/" target="_blank" rel="noopener noreferrer">
+              <svg><use href="#icon-linkedin"></use></svg>
+              <span data-i18n="partnership_linkedin">لينكدإن الفريق</span>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -372,6 +429,31 @@
               </div>
             </div>
           </li>
+          <li>
+            <div class="member-aside">
+              <img class="member-photo" src="assets/members/tarfah.png" alt="ترفه ثامر الشمري" width="96" height="96" data-i18n-alt="name_tarfah" />
+              <span class="member-role" data-i18n="role_member">عضو</span>
+            </div>
+            <div class="member-info">
+              <span class="member-name" data-i18n="name_tarfah">ترفه ثامر الشمري</span>
+              <span class="member-specialty" data-i18n="spec_tarfah">الإعلام</span>
+              <span class="member-duty" data-i18n="duty_tarfah">صناعة المحتوى الإعلامي، وإدارة التواصل الرقمي، والتغطيات الإعلامية للمشاريع التقنية</span>
+              <div class="member-contacts" data-i18n-aria="contacts_tarfah">
+                <a class="icon-btn" href="tel:+966506320339" data-person="tarfah" data-action="call" title="اتصال" aria-label="اتصال بترفه">
+                  <svg><use href="#icon-phone"></use></svg>
+                </a>
+                <a class="icon-btn" href="mailto:Tarfahalshammari0@gmail.com" data-person="tarfah" data-action="email" title="إيميل" aria-label="إيميل ترفه">
+                  <svg><use href="#icon-mail"></use></svg>
+                </a>
+                <a class="icon-btn" href="https://www.linkedin.com/in/tarfah-alshammari-9ba03b385/" data-person="tarfah" data-action="linkedin" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="لينكدإن ترفه">
+                  <svg><use href="#icon-linkedin"></use></svg>
+                </a>
+                <a class="icon-btn" href="assets/cv/tarfah.pdf" data-person="tarfah" data-action="cv" target="_blank" rel="noopener noreferrer" download="ترفه-ثامر-الشمري-CV.pdf" title="السيرة الذاتية" aria-label="عرض سيرة ترفه الذاتية">
+                  <svg><use href="#icon-cv"></use></svg>
+                </a>
+              </div>
+            </div>
+          </li>
         </ul>
       </div>
     </section>
@@ -381,6 +463,20 @@
         <h2 data-i18n="nav_contact">تواصل معنا</h2>
         <p class="section-lead" data-i18n="contact_lead">اضغطوا على الأيقونة للتواصل مباشرة.</p>
         <ul class="quick-contact">
+          <li class="partnership-row">
+            <div>
+              <p class="quick-name" data-i18n="partnership">تعاون وشراكة</p>
+              <p class="quick-note" data-i18n="partnership_hint">تواصلوا معنا للشراكة او التعاونات عبر الإيميل أو لينكدإن.</p>
+            </div>
+            <div class="quick-icons">
+              <a class="icon-btn" href="mailto:tuwaiq.falcons@gmail.com" title="إيميل الشراكة" aria-label="إيميل الشراكة" data-i18n-aria="partnership_email" data-i18n-title="partnership_email">
+                <svg><use href="#icon-mail"></use></svg>
+              </a>
+              <a class="icon-btn" href="https://www.linkedin.com/company/falcons-tuwaiq/" target="_blank" rel="noopener noreferrer" title="لينكدإن الفريق" aria-label="لينكدإن الفريق" data-i18n-aria="partnership_linkedin" data-i18n-title="partnership_linkedin">
+                <svg><use href="#icon-linkedin"></use></svg>
+              </a>
+            </div>
+          </li>
           <li>
             <p class="quick-name" data-i18n="name_munira">منيرة فهيد الشمري</p>
             <div class="quick-icons">
@@ -443,6 +539,15 @@
               <a class="icon-btn" href="https://www.linkedin.com/in/tala-almermesh-383882420" data-person="tala" data-action="linkedin" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="لينكدإن تالا"><svg><use href="#icon-linkedin"></use></svg></a>
             </div>
           </li>
+          <li>
+            <p class="quick-name" data-i18n="name_tarfah">ترفه ثامر الشمري</p>
+            <div class="quick-icons">
+              <a class="icon-btn" href="tel:+966506320339" data-person="tarfah" data-action="call" title="اتصال" aria-label="اتصال بترفه"><svg><use href="#icon-phone"></use></svg></a>
+              <a class="icon-btn" href="mailto:Tarfahalshammari0@gmail.com" data-person="tarfah" data-action="email" title="إيميل" aria-label="إيميل ترفه"><svg><use href="#icon-mail"></use></svg></a>
+              <a class="icon-btn" href="https://www.linkedin.com/in/tarfah-alshammari-9ba03b385/" data-person="tarfah" data-action="linkedin" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="لينكدإن ترفه"><svg><use href="#icon-linkedin"></use></svg></a>
+              <a class="icon-btn" href="assets/cv/tarfah.pdf" data-person="tarfah" data-action="cv" target="_blank" rel="noopener noreferrer" download="ترفه-ثامر-الشمري-CV.pdf" title="السيرة الذاتية" aria-label="عرض سيرة ترفه الذاتية"><svg><use href="#icon-cv"></use></svg></a>
+            </div>
+          </li>
         </ul>
       </div>
     </section>
@@ -453,6 +558,6 @@
     <p>© <span id="year"></span> <span data-i18n="footer_name">صقور طويق حائل</span></p>
   </footer>
 
-  <script src="script.js?v=6"></script>
+  <script src="script.js?v=12"></script>
 </body>
 </html>
