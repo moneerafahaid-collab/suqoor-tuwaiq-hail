@@ -640,6 +640,15 @@ a {
   font-weight: 600;
 }
 
+.service-card p.service-note {
+  margin: auto 0 0;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(212, 180, 131, 0.14);
+  color: var(--sand);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
 .service-arrow {
   display: grid;
   place-items: center;
