@@ -1370,6 +1370,18 @@ html[lang="en"] .logo {
   }
 }
 
+@media (max-width: 600px) {
+  .header-end {
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .header-x {
+    display: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .hero-sky,
