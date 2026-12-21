@@ -1,8 +1,8 @@
 # Cloudflare Pages config for the tuwaiq-falcons project.
-# The site is plain static files at the repository root; functions/ holds the
+# The site's public files live in public/; functions/ holds the
 # Pages Functions (the visitor counter at /api/visits).
 name = "tuwaiq-falcons"
-pages_build_output_dir = "."
+pages_build_output_dir = "public"
 compatibility_date = "2026-12-01"
 
 [[d1_databases]]
