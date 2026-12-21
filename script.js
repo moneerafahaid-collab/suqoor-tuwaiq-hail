@@ -189,6 +189,7 @@ const I18N = {
     contacts_tarfah: "وسائل التواصل لترفه",
     contact_lead: "للشراكات والاستفسارات راسلوا الفريق مباشرة، أو تواصلوا مع أي عضوة من الأعضاء.",
     footer_name: "صقور طويق حائل",
+    visits_label: "عدد زوار الموقع:",
     short_munira: "منيرة",
     short_nouf: "نوف",
     short_mona: "منى",
@@ -390,6 +391,7 @@ const I18N = {
     contacts_tarfah: "Tarfah contact options",
     contact_lead: "For partnerships and enquiries, write to the team directly, or reach any member below.",
     footer_name: "Tuwaiq Falcons Hail",
+    visits_label: "Site visitors:",
     short_munira: "Munira",
     short_nouf: "Nouf",
     short_mona: "Mona",
@@ -511,6 +513,31 @@ if ("IntersectionObserver" in window && partnershipMenu && partnershipSection) {
 
 if (year) {
   year.textContent = String(new Date().getFullYear());
+}
+
+// Visitor counter: the site had 562 visitors before counting began, so the
+// stored hit count is added to that. A visit is counted once per browser session.
+const visitCounter = document.querySelector("#visit-counter");
+const visitCount = document.querySelector("#visit-count");
+if (visitCounter && visitCount) {
+  const VISITS_BEFORE = 562;
+  const counterUrl = "https://abacus.jasoncameron.dev";
+  const counterKey = "suqoor-tuwaiq-hail/visits";
+  let counted = false;
+  try {
+    counted = sessionStorage.getItem("visitCounted") === "1";
+  } catch (error) {}
+  fetch(`${counterUrl}/${counted ? "get" : "hit"}/${counterKey}`)
+    .then((response) => (response.ok || response.status === 404 ? response.json() : Promise.reject()))
+    .then((data) => {
+      const hits = typeof data.value === "number" && data.value > 0 ? data.value : 0;
+      try {
+        sessionStorage.setItem("visitCounted", "1");
+      } catch (error) {}
+      visitCount.textContent = (VISITS_BEFORE + hits).toLocaleString("en-US");
+      visitCounter.hidden = false;
+    })
+    .catch(() => {});
 }
 
 const onScroll = () => {
