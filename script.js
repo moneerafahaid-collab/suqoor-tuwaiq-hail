@@ -515,26 +515,24 @@ if (year) {
   year.textContent = String(new Date().getFullYear());
 }
 
-// Visitor counter: the site had 562 visitors before counting began, so the
-// stored hit count is added to that. A visit is counted once per browser session.
+// Visitor counter: the total lives in the site's own database, behind
+// /api/visits. A visit is counted (POST) once per browser session; later
+// pages in the same session only read the total (GET).
 const visitCounter = document.querySelector("#visit-counter");
 const visitCount = document.querySelector("#visit-count");
 if (visitCounter && visitCount) {
-  const VISITS_BEFORE = 562;
-  const counterUrl = "https://abacus.jasoncameron.dev";
-  const counterKey = "suqoor-tuwaiq-hail/visits";
   let counted = false;
   try {
     counted = sessionStorage.getItem("visitCounted") === "1";
   } catch (error) {}
-  fetch(`${counterUrl}/${counted ? "get" : "hit"}/${counterKey}`)
-    .then((response) => (response.ok || response.status === 404 ? response.json() : Promise.reject()))
+  fetch("/api/visits", { method: counted ? "GET" : "POST", cache: "no-store" })
+    .then((response) => (response.ok ? response.json() : Promise.reject()))
     .then((data) => {
-      const hits = typeof data.value === "number" && data.value > 0 ? data.value : 0;
+      if (typeof data.visits !== "number" || data.visits <= 0) return;
       try {
         sessionStorage.setItem("visitCounted", "1");
       } catch (error) {}
-      visitCount.textContent = (VISITS_BEFORE + hits).toLocaleString("en-US");
+      visitCount.textContent = data.visits.toLocaleString("en-US");
       visitCounter.hidden = false;
     })
     .catch(() => {});
