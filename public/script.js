@@ -10,6 +10,7 @@ const I18N = {
     description: "فريق صقور طويق (Tuwaiq Falcons) من حائل — فريق تقني نسائي سعودي يقدّم خدمات تطوير المواقع والأنظمة والأردوينو وتحليل البيانات ومؤشرات الأداء.",
     lang_code: "EN",
     lang_label: "Switch to English",
+    menu: "القائمة",
     brand: "صقور طويق",
     nav_services: "خدماتنا",
     cta_request: "اطلب خدمة",
@@ -27,6 +28,12 @@ const I18N = {
     services_title: "خدماتنا",
     services_lead: "حلول تقنية متكاملة للجهات والشركات ورواد الأعمال، من الفكرة إلى التشغيل.",
     svc_request: "اطلب الخدمة",
+    grp_build: "البناء الرقمي",
+    grp_devices: "الأجهزة الذكية",
+    grp_data: "البيانات والاستراتيجية",
+    grp_ai: "الذكاء الاصطناعي والمحتوى",
+    ach_group_awards: "جوائز ومسابقات",
+    ach_group_gov: "مشاريع حكومية",
     custom_title: "عندك فكرة مختلفة؟",
     custom_text: "نصمّم لك حلاً تقنياً حسب احتياجك. تواصل معنا ونرتّب لك جلسة استشارية.",
     custom_cta: "اطلب استشارة",
@@ -43,85 +50,80 @@ const I18N = {
     place_6: "المركز السادس",
     place_stage2: "التأهل للمرحلة الثانية",
     place_hackathon: "هاكاثون هيلثون",
-    place_gov: "مشروع حكومي",
     channels_title: "قنوات الفريق",
     channel_tiktok: "تيك توك",
     channel_x: "حسابنا على X",
-    directory_title: "دليل الأعضاء",
+    channel_instagram: "انستقرام",
     doc_qr_alt: "رمز QR للتحقق من وثيقة العمل الحر",
-    doc_verify: "للتحقق من صحة الوثيقة",
     doc_label: "وثيقة العمل الحر",
     doc_note: "نعمل بوثيقة عمل حر رسمية، امسح الرمز للتحقق.",
     privacy_link: "سياسة الخصوصية",
     terms_link: "شروط الاستخدام",
-    legal_label: "روابط قانونية",
-    svc1_tag: "ويب",
+    member_login: "دخول الأعضاء",
+    legal_label: "روابط الموقع",
     svc1_title: "تطوير المواقع والمنصات",
     svc1_desc: "مواقع تعريفية ومنصات متعددة المستخدمين تعمل بسلاسة على كل الأجهزة.",
-    svc2_tag: "تصميم",
     svc2_title: "تصميم الواجهات UI/UX",
     svc2_desc: "واجهات واضحة وتجربة استخدام مدروسة للمواقع والتطبيقات.",
-    svc3_tag: "أنظمة",
     svc3_title: "أنظمة إدارية مخصصة",
     svc3_desc: "أنظمة لإدارة العمليات والموظفين والطلبات والصلاحيات.",
-    svc4_tag: "أنظمة مدمجة",
     svc4_title: "الأردوينو وإنترنت الأشياء",
     svc4_desc: "نماذج أولية وأجهزة ذكية بالأردوينو والحساسات، وربطها بالتطبيقات.",
-    svc5_tag: "درون",
     svc5_title: "الدرون والأنظمة الذكية",
     svc5_desc: "دمج الدرون مع الحساسات والبرمجيات لجمع البيانات ومراقبة المواقع.",
-    svc6_tag: "بيانات",
     svc6_title: "تحليل البيانات ولوحات المؤشرات",
     svc6_desc: "لوحات تفاعلية تحوّل بياناتك إلى قرارات واضحة.",
-    svc7_tag: "استراتيجية",
     svc7_title: "مؤشرات الأداء KPIs والاستراتيجيات",
     svc7_desc: "بناء مؤشرات أداء قابلة للقياس وخطط مرتبطة بأهداف الجهة.",
-    svc8_tag: "ذكاء اصطناعي",
     svc8_title: "الوكلاء الأذكياء AI Agents",
     svc8_desc: "مساعدات ذكية تخدم عملاءك وتجيب عن أسئلتهم على مدار الساعة.",
-    svc9_tag: "توعوي",
     svc9_title: "الأمن والحماية الكمومية",
     svc9_desc: "نشر الوعي بمخاطر الاختراق الكمومي المستقبلي وأهمية الاستعداد لها لحماية البيانات والمعاملات.",
     svc9_note: "محتوى توعوي، وليس خدمة مقدّمة",
-    svc10_tag: "جودة",
     svc10_title: "ضمان جودة البرمجيات",
     svc10_desc: "اختبار الأنظمة ومراجعتها قبل الإطلاق لضمان الأداء والاستقرار.",
-    svc11_tag: "استشارات",
     svc11_title: "التحول الرقمي والتقارير",
     svc11_desc: "تقييم الوضع الحالي وإعداد تقارير وخطط عملية للتحول الرقمي.",
-    svc12_tag: "إعلام",
     svc12_title: "المحتوى والإعلام الرقمي",
     svc12_desc: "صناعة المحتوى وإدارة الحسابات والتغطية الإعلامية للمشاريع التقنية.",
     nav_label: "القائمة الرئيسية",
     nav_about: "من نحن",
-    nav_partnerships: "شراكات",
     nav_achievements: "إنجازاتنا",
     nav_members: "الأعضاء",
+    nav_news: "آخر أخبارنا",
+    news_title: "آخر أخبارنا",
+    news_lead: "مختارات من آخر ما نشرناه على X ولينكدإن.",
+    news_x: "X",
+    news_linkedin: "لينكدإن",
+    news_x_fallback: "تعذّر عرض التغريدة هنا. افتحوها مباشرة على حسابنا.",
+    news_x_post: "اقرأ التغريدة",
+    news_prev: "المنشور السابق",
+    news_next: "المنشور التالي",
+    news_track: "آخر منشوراتنا",
+    news_x_title: "تغريدة لصقور طويق على X",
+    news_x_cta: "افتح حسابنا على X",
+    news_li_fallback: "اطّلعوا على آخر منشوراتنا وأخبار مشاريعنا في صفحة الفريق.",
+    news_li_cta: "افتح صفحتنا على لينكدإن",
+    news_li_title: "منشور لصقور طويق على لينكدإن",
+    news_li_open: "اقرأ المنشور",
     nav_contact: "تواصل معنا",
     tiktok: "تيك توك صقور طويق",
     x_company: "صقور طويق على X",
+    instagram_company: "صقور طويق على انستقرام",
     linkedin_company: "لينكدإن صقور طويق",
-    partnership: "تعاون وشراكة",
-    partnership_hint: "تواصلوا معنا للشراكة او التعاونات عبر الإيميل أو لينكدإن أو X.",
     partnership_email: "إيميل الشراكة",
     partnership_linkedin: "لينكدإن الفريق",
     partnerships_title: "شراكات تصنع الأثر",
     partnerships_lead:
-      "يفتح فريق صقور طويق حائل النسائية أبوابها للشراكات والتعاونات المثمرة مع الجهات والمؤسسات والمبادرات، إيمانًا منا بأن الابتكار يبدأ بتكامل الأفكار، وأن العمل المشترك يصنع فرصًا أكبر وأثرًا أبقى. نرحّب بكل شراكة تجمعنا على الطموح، وتحوّل الأفكار إلى إنجازات.",
+      "يفتح فريق صقور طويق حائل النسائي أبوابه للشراكات والتعاونات المثمرة مع الجهات والمؤسسات والمبادرات، إيمانًا منا بأن الابتكار يبدأ بتكامل الأفكار، وأن العمل المشترك يصنع فرصًا أكبر وأثرًا أبقى. نرحّب بكل شراكة تجمعنا على الطموح، وتحوّل الأفكار إلى إنجازات.",
     hero_label: "مقدمة الفريق",
     logo_alt: "شعار فريق صقور طويق حائل — Tuwaiq Falcons",
     hero_title: "نحلق فوق القمم",
     hero_lede:
-      "في فريق صقور طويق نؤمن بأنه لا حدود للشغف لتحقيقه وأستلهامنا من طموح وطننا الذي لا يرضى إلا بالقمة ونبتكر اليوم لنبني حلول الغد ونحاط بالطاقات الواعدة لنصنع أثراً حقيقياً يلامس عنان السماء.",
-    cta_about: "تعرّف علينا",
+      "في فريق صقور طويق نؤمن بأن الشغف لا حدود له، ونستلهم طموحنا من وطنٍ لا يرضى إلا بالقمة. نبتكر اليوم لنبني حلول الغد، ونحيط أنفسنا بالطاقات الواعدة لنصنع أثرًا حقيقيًا يلامس عنان السماء.",
     about_lead:
       "فريق من المهندسات يجمعنا الطموح والشغف، ونحوّل التحديات إلى إنجازات. نقدّم حلولاً تقنية في البرمجة والبيانات والأنظمة المدمجة والاستراتيجيات، ونؤمن بأن الابتكار يبدأ بفكرة ويكبر بالشغف ويتحقق بالعمل الجماعي.",
-    fact_location: "المقر",
     fact_location_value: "غرفة حائل التجارية، حائل، المملكة العربية السعودية",
-    fact_experience: "الخبرات",
-    fact_experience_value: "أكثر من ٩ سنوات مجتمعة",
-    fact_focus: "التخصص",
-    fact_focus_value: "تطوير · منصات · واجهات · بيانات · استراتيجيات · KPIs · برمجة · أنظمة مدمجة · أردوينو · درون · شبكات · تقنيات الكموم · جودة برمجيات · وكلاء أذكياء · تحول رقمي · محتوى · إعلام · تواصل رقمي",
     achievements_lead: "مسيرة عملية في الواجهات الحكومية، الهيكلة التقنية، والابتكار.",
     ach1_title: "بناء واجهات حكومية",
     ach1_desc: "تصميم وتطوير واجهات رقمية لمشاريع حكومية.",
@@ -154,7 +156,6 @@ const I18N = {
     alt_ashaiba: "عشيبة",
     members_lead: "قائدة الفريق والأعضاء — تخصصات متكاملة لصناعة حلول تقنية.",
     role_leader: "قائدة الفريق",
-    role_member: "عضو",
     name_munira: "منيرة فهيد الشمري",
     name_nouf: "نوف نايف الشمري",
     name_mona: "منى مرشد الشمري",
@@ -190,6 +191,10 @@ const I18N = {
     contact_lead: "للشراكات والاستفسارات راسلوا الفريق مباشرة، أو تواصلوا مع أي عضوة من الأعضاء.",
     footer_name: "صقور طويق حائل",
     visits_label: "عدد زوار الموقع:",
+    footer_about: "فريق تقني نسائي سعودي من حائل، نقدّم حلولًا في تطوير المواقع والأنظمة والأجهزة الذكية وتحليل البيانات.",
+    footer_links: "روابط سريعة",
+    footer_reach: "معلومات التواصل",
+    rights: "جميع الحقوق محفوظة.",
     short_munira: "منيرة",
     short_nouf: "نوف",
     short_mona: "منى",
@@ -211,6 +216,7 @@ const I18N = {
     description: "Tuwaiq Falcons (صقور طويق) from Hail — an all-Saudi women's tech team offering web, systems, Arduino, data analysis and KPI services.",
     lang_code: "ع",
     lang_label: "التبديل إلى العربية",
+    menu: "Menu",
     brand: "Tuwaiq Falcons",
     nav_services: "Services",
     cta_request: "Request a service",
@@ -228,6 +234,12 @@ const I18N = {
     services_title: "Our services",
     services_lead: "End-to-end technical solutions for organizations, companies and entrepreneurs, from idea to launch.",
     svc_request: "Request this service",
+    grp_build: "Digital builds",
+    grp_devices: "Smart devices",
+    grp_data: "Data & strategy",
+    grp_ai: "AI & content",
+    ach_group_awards: "Awards & hackathons",
+    ach_group_gov: "Government projects",
     custom_title: "Have a different idea?",
     custom_text: "We'll design a solution around your needs. Get in touch and we'll set up a consultation.",
     custom_cta: "Request a consultation",
@@ -244,66 +256,67 @@ const I18N = {
     place_6: "6th place",
     place_stage2: "Qualified for stage two",
     place_hackathon: "Healthathon",
-    place_gov: "Government project",
     channels_title: "Team channels",
     channel_tiktok: "TikTok",
     channel_x: "Our X account",
-    directory_title: "Member directory",
+    channel_instagram: "Instagram",
     doc_qr_alt: "QR code to verify the freelance document",
-    doc_verify: "Scan to verify the document",
     doc_label: "Freelance document",
     doc_note: "We work under an official freelance document. Scan the code to verify it.",
     privacy_link: "Privacy policy",
     terms_link: "Terms of use",
-    legal_label: "Legal links",
-    svc1_tag: "Web",
+    member_login: "Members sign in",
+    legal_label: "Site links",
     svc1_title: "Websites & platforms",
     svc1_desc: "Company websites and multi-user platforms that run smoothly on every device.",
-    svc2_tag: "Design",
     svc2_title: "UI/UX design",
     svc2_desc: "Clear interfaces and well-planned user experiences for websites and apps.",
-    svc3_tag: "Systems",
     svc3_title: "Custom admin systems",
     svc3_desc: "Systems to manage operations, staff, requests and permissions.",
-    svc4_tag: "Embedded",
     svc4_title: "Arduino & IoT",
     svc4_desc: "Prototypes and smart devices built with Arduino and sensors, connected to apps.",
-    svc5_tag: "Drones",
     svc5_title: "Drones & smart systems",
     svc5_desc: "Drones combined with sensors and software to collect data and monitor sites.",
-    svc6_tag: "Data",
     svc6_title: "Data analysis & dashboards",
     svc6_desc: "Interactive dashboards that turn your data into clear decisions.",
-    svc7_tag: "Strategy",
     svc7_title: "KPIs & strategy",
     svc7_desc: "Measurable performance indicators and plans tied to your organization's goals.",
-    svc8_tag: "AI",
     svc8_title: "AI agents",
     svc8_desc: "Smart assistants that serve your customers and answer their questions around the clock.",
-    svc9_tag: "Awareness",
     svc9_title: "Security & quantum-safe protection",
     svc9_desc: "Raising awareness of future quantum hacking risks and why preparing for them matters to protect data and transactions.",
     svc9_note: "Awareness content, not an offered service",
-    svc10_tag: "Quality",
     svc10_title: "Software quality assurance",
     svc10_desc: "Testing and reviewing systems before launch for performance and stability.",
-    svc11_tag: "Consulting",
     svc11_title: "Digital transformation & reports",
     svc11_desc: "Assessing where you are and preparing practical reports and plans for going digital.",
-    svc12_tag: "Media",
     svc12_title: "Digital content & media",
     svc12_desc: "Content creation, account management and media coverage for tech projects.",
     nav_label: "Main menu",
     nav_about: "About",
-    nav_partnerships: "Partnerships",
     nav_achievements: "Achievements",
     nav_members: "Members",
+    nav_news: "News",
+    news_title: "Latest news",
+    news_lead: "A selection of our latest posts on X and LinkedIn.",
+    news_x: "X",
+    news_linkedin: "LinkedIn",
+    news_x_fallback: "This post can't be shown here right now. Open it on our X profile.",
+    news_x_post: "Read the post",
+    news_prev: "Previous post",
+    news_next: "Next post",
+    news_track: "Our latest posts",
+    news_x_title: "Tuwaiq Falcons post on X",
+    news_x_cta: "Open our X profile",
+    news_li_fallback: "See our latest posts and project news on the team's LinkedIn page.",
+    news_li_cta: "Open our LinkedIn page",
+    news_li_title: "Tuwaiq Falcons post on LinkedIn",
+    news_li_open: "Read the post",
     nav_contact: "Contact",
     tiktok: "Tuwaiq Falcons on TikTok",
     x_company: "Tuwaiq Falcons on X",
+    instagram_company: "Tuwaiq Falcons on Instagram",
     linkedin_company: "Tuwaiq Falcons on LinkedIn",
-    partnership: "Partnerships",
-    partnership_hint: "Reach us for partnerships or collaborations by email, LinkedIn or X.",
     partnership_email: "Partnership email",
     partnership_linkedin: "Team LinkedIn",
     partnerships_title: "Partnerships that create impact",
@@ -314,15 +327,9 @@ const I18N = {
     hero_title: "We soar above the peaks",
     hero_lede:
       "At Tuwaiq Falcons, we believe passion has no limits. We draw inspiration from our nation's ambition that settles for nothing less than the summit. We innovate today to build tomorrow's solutions, and we surround ourselves with promising talent to create a real impact that reaches the sky.",
-    cta_about: "Meet us",
     about_lead:
       "We are a team of women engineers united by ambition and passion, turning challenges into achievements. We deliver technical solutions in programming, data, embedded systems and strategy, and we believe innovation starts with an idea, grows with passion, and is realized through teamwork.",
-    fact_location: "Location",
     fact_location_value: "Hail Chamber of Commerce, Hail, Saudi Arabia",
-    fact_experience: "Experience",
-    fact_experience_value: "More than 9 years combined",
-    fact_focus: "Focus",
-    fact_focus_value: "Development · Platforms · Interfaces · Data · Strategy · KPIs · Programming · Embedded systems · Arduino · Drones · Networks · Quantum technologies · Software quality · AI agents · Digital transformation · Content · Media · Digital communications",
     achievements_lead: "A practical journey in government interfaces, technical restructuring, and innovation.",
     ach1_title: "Building government interfaces",
     ach1_desc: "Designing and developing digital interfaces for government projects.",
@@ -356,7 +363,6 @@ const I18N = {
     alt_ashaiba: "Ashaiba",
     members_lead: "Team leader and members — complementary specialties for building technical solutions.",
     role_leader: "Team leader",
-    role_member: "Member",
     name_munira: "Munirah Fuhaid Al-Shammari",
     name_nouf: "Nouf Naif Al-Shammari",
     name_mona: "Mona Murshid Al-Shammari",
@@ -392,6 +398,10 @@ const I18N = {
     contact_lead: "For partnerships and enquiries, write to the team directly, or reach any member below.",
     footer_name: "Tuwaiq Falcons Hail",
     visits_label: "Site visitors:",
+    footer_about: "An all-Saudi women's tech team from Hail, building websites, systems, smart devices and data solutions.",
+    footer_links: "Quick links",
+    footer_reach: "Contact details",
+    rights: "All rights reserved.",
     short_munira: "Munira",
     short_nouf: "Nouf",
     short_mona: "Mona",
@@ -409,7 +419,21 @@ const I18N = {
   },
 };
 
-const getLang = () => (localStorage.getItem(LANG_KEY) === "en" ? "en" : "ar");
+// Storage can throw (private mode, blocked cookies): never let it stop the page.
+const readStore = (store, key) => {
+  try {
+    return window[store].getItem(key);
+  } catch (error) {
+    return null;
+  }
+};
+const writeStore = (store, key, value) => {
+  try {
+    window[store].setItem(key, value);
+  } catch (error) {}
+};
+
+const getLang = () => (readStore("localStorage", LANG_KEY) === "en" ? "en" : "ar");
 
 const applyLanguage = (lang) => {
   const pack = I18N[lang] || I18N.ar;
@@ -466,49 +490,141 @@ const langToggle = document.querySelector("#lang-toggle");
 if (langToggle) {
   langToggle.addEventListener("click", () => {
     const next = getLang() === "ar" ? "en" : "ar";
-    localStorage.setItem(LANG_KEY, next);
+    writeStore("localStorage", LANG_KEY, next);
     applyLanguage(next);
   });
 }
 
-const partnershipMenu = document.querySelector("#partnership-menu");
-const partnershipSection = document.querySelector("#partnerships");
-const partnershipMark = document.querySelector("#partnerships-mark");
+// Mobile menu: close on outside click, Escape, or when a link inside is followed.
+const mobileMenu = document.querySelector("#mobile-menu");
 
-if (partnershipMenu) {
+if (mobileMenu) {
+  mobileMenu.querySelectorAll(".header-menu-panel a").forEach((link) => {
+    link.addEventListener("click", () => mobileMenu.removeAttribute("open"));
+  });
+
   document.addEventListener("click", (event) => {
-    if (!partnershipMenu.contains(event.target) && !partnershipMark?.contains(event.target)) {
-      partnershipMenu.removeAttribute("open");
-    }
+    if (!mobileMenu.contains(event.target)) mobileMenu.removeAttribute("open");
   });
+
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-      partnershipMenu.removeAttribute("open");
-    }
-  });
-  partnershipMenu.querySelectorAll('a[href="#partnerships"]').forEach((link) => {
-    link.addEventListener("click", () => partnershipMenu.removeAttribute("open"));
+    if (event.key !== "Escape" || !mobileMenu.open) return;
+    mobileMenu.removeAttribute("open");
+    mobileMenu.querySelector("summary")?.focus();
   });
 }
 
-if (partnershipMark && partnershipMenu) {
-  partnershipMark.addEventListener("click", () => {
-    const willOpen = !partnershipMenu.hasAttribute("open");
-    partnershipMenu.toggleAttribute("open", willOpen);
-    if (willOpen) {
-      document.querySelector("#partnership-trigger")?.focus();
-    }
+// Latest news: each card shows one chosen post from X or LinkedIn. The
+// embeds load only when the section comes near the screen, so visitors who
+// never scroll there don't contact either site.
+const newsSection = document.querySelector("#news");
+
+const showNewsFallback = (card) => {
+  card.querySelector(".news-embed")?.remove();
+  const fallback = card.querySelector(".news-fallback");
+  if (fallback) fallback.hidden = false;
+};
+
+// LinkedIn: accepts a post link ("...-share-123", "...-ugcPost-123",
+// "...-activity-123"), an "Embed this post" src, or a bare urn.
+const linkedinEmbedUrl = (value) => {
+  const found =
+    value.match(/urn:li:(share|ugcPost|activity):(\d{10,})/) ||
+    value.match(/(share|ugcPost|activity)-(\d{10,})/);
+  if (!found) return null;
+  return `https://www.linkedin.com/embed/feed/update/urn:li:${found[1]}:${found[2]}?collapsed=1`;
+};
+
+// X: accepts a post link like x.com/<user>/status/<id>.
+const xEmbedUrl = (value) => {
+  const found = value.match(/status(?:es)?\/(\d{10,})/);
+  if (!found) return null;
+  const lang = getLang() === "en" ? "en" : "ar";
+  return `https://platform.twitter.com/embed/Tweet.html?id=${found[1]}&theme=dark&dnt=true&lang=${lang}`;
+};
+
+const loadNewsPost = (card) => {
+  const value = (card.dataset.post || "").trim();
+  const platform = card.dataset.platform;
+  const src = platform === "x" ? xEmbedUrl(value) : linkedinEmbedUrl(value);
+  const holder = card.querySelector(".news-embed");
+  if (!src || !holder) {
+    showNewsFallback(card);
+    return;
+  }
+  const pack = I18N[getLang()] || I18N.ar;
+  const frame = document.createElement("iframe");
+  frame.src = src;
+  frame.title = platform === "x" ? pack.news_x_title : pack.news_li_title;
+  frame.tabIndex = -1;
+  frame.addEventListener("error", () => showNewsFallback(card));
+  holder.appendChild(frame);
+
+  // The whole post opens the original; the visible link below does the same
+  // for keyboard and screen-reader users.
+  const open = card.querySelector(".news-open");
+  if (open) {
+    const cover = document.createElement("a");
+    cover.className = "news-cover";
+    cover.href = open.href;
+    cover.target = "_blank";
+    cover.rel = "noopener noreferrer";
+    cover.tabIndex = -1;
+    cover.setAttribute("aria-hidden", "true");
+    holder.appendChild(cover);
+  }
+};
+
+// Slider: the arrows move by one card; swipe and trackpad scroll natively.
+// In right-to-left pages "next" moves left, so steps follow the page direction.
+const newsTrack = document.querySelector("#news-track");
+const newsNavs = document.querySelectorAll(".news-nav");
+
+if (newsTrack && newsNavs.length) {
+  const cardStep = () => {
+    const card = newsTrack.querySelector(".news-card");
+    if (!card) return newsTrack.clientWidth;
+    const gap = parseFloat(getComputedStyle(newsTrack).columnGap) || 0;
+    return card.getBoundingClientRect().width + gap;
+  };
+
+  const updateNav = () => {
+    const max = newsTrack.scrollWidth - newsTrack.clientWidth;
+    const pos = Math.abs(newsTrack.scrollLeft);
+    newsNavs.forEach((button) => {
+      const step = Number(button.dataset.step);
+      button.disabled = max <= 2 || (step < 0 ? pos <= 2 : pos >= max - 2);
+    });
+  };
+
+  newsNavs.forEach((button) => {
+    button.addEventListener("click", () => {
+      const rtl = getComputedStyle(newsTrack).direction === "rtl";
+      newsTrack.scrollBy({ left: Number(button.dataset.step) * cardStep() * (rtl ? -1 : 1), behavior: "smooth" });
+    });
   });
+
+  newsTrack.addEventListener("scroll", updateNav, { passive: true });
+  window.addEventListener("resize", updateNav);
+  if (langToggle) langToggle.addEventListener("click", () => window.requestAnimationFrame(updateNav));
+  updateNav();
 }
 
-if ("IntersectionObserver" in window && partnershipMenu && partnershipSection) {
-  const partnershipObserver = new IntersectionObserver(
-    (entries) => {
-      partnershipMenu.classList.toggle("is-current", entries.some((entry) => entry.isIntersecting));
-    },
-    { threshold: 0.4 }
-  );
-  partnershipObserver.observe(partnershipSection);
+if (newsSection) {
+  const loadNews = () => newsSection.querySelectorAll(".news-post").forEach(loadNewsPost);
+  if ("IntersectionObserver" in window) {
+    const newsObserver = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+        newsObserver.disconnect();
+        loadNews();
+      },
+      { rootMargin: "400px 0px" }
+    );
+    newsObserver.observe(newsSection);
+  } else {
+    loadNews();
+  }
 }
 
 if (year) {
@@ -521,17 +637,12 @@ if (year) {
 const visitCounter = document.querySelector("#visit-counter");
 const visitCount = document.querySelector("#visit-count");
 if (visitCounter && visitCount) {
-  let counted = false;
-  try {
-    counted = sessionStorage.getItem("visitCounted") === "1";
-  } catch (error) {}
+  const counted = readStore("sessionStorage", "visitCounted") === "1";
   fetch("/api/visits", { method: counted ? "GET" : "POST", cache: "no-store" })
     .then((response) => (response.ok ? response.json() : Promise.reject()))
     .then((data) => {
       if (typeof data.visits !== "number" || data.visits <= 0) return;
-      try {
-        sessionStorage.setItem("visitCounted", "1");
-      } catch (error) {}
+      writeStore("sessionStorage", "visitCounted", "1");
       visitCount.textContent = data.visits.toLocaleString("en-US");
       visitCounter.hidden = false;
     })
@@ -566,25 +677,3 @@ if ("IntersectionObserver" in window && members.length) {
 } else {
   members.forEach((item) => item.classList.add("is-visible"));
 }
-
-document.addEventListener("click", (event) => {
-  const trigger = event.target.closest("[data-cv]");
-  if (!trigger) return;
-  const dialog = document.getElementById(`cv-${trigger.dataset.cv}`);
-  if (dialog && typeof dialog.showModal === "function" && !dialog.open) {
-    dialog.showModal();
-  }
-});
-
-document.querySelectorAll(".cv-dialog").forEach((dialog) => {
-  const closeBtn = dialog.querySelector(".cv-close");
-  if (closeBtn) {
-    closeBtn.addEventListener("click", () => dialog.close());
-  }
-
-  dialog.addEventListener("click", (event) => {
-    if (event.target === dialog) {
-      dialog.close();
-    }
-  });
-});
