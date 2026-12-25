@@ -144,10 +144,10 @@
     <div class="header-end">
       <nav class="nav" data-i18n-aria="nav_label">
         <a href="#about" data-i18n="nav_about">من نحن</a>
+        <a href="#news" data-i18n="nav_news">آخر أخبارنا</a>
         <a href="#services" data-i18n="nav_services">خدماتنا</a>
         <a href="#achievements" data-i18n="nav_achievements">إنجازاتنا</a>
         <a href="#members" data-i18n="nav_members">الأعضاء</a>
-        <a href="#news" data-i18n="nav_news">آخر أخبارنا</a>
         <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
       </nav>
       <details class="header-menu mobile-menu" id="mobile-menu">
@@ -157,10 +157,10 @@
         <div class="header-menu-panel">
           <nav class="mobile-nav" data-i18n-aria="nav_label" aria-label="القائمة الرئيسية">
             <a class="header-menu-link" href="#about" data-i18n="nav_about">من نحن</a>
+            <a class="header-menu-link" href="#news" data-i18n="nav_news">آخر أخبارنا</a>
             <a class="header-menu-link" href="#services" data-i18n="nav_services">خدماتنا</a>
             <a class="header-menu-link" href="#achievements" data-i18n="nav_achievements">إنجازاتنا</a>
             <a class="header-menu-link" href="#members" data-i18n="nav_members">الأعضاء</a>
-            <a class="header-menu-link" href="#news" data-i18n="nav_news">آخر أخبارنا</a>
             <a class="header-menu-link" href="#contact" data-i18n="nav_contact">تواصل معنا</a>
           </nav>
         </div>
@@ -230,6 +230,106 @@
             <p data-i18n="why5_desc">المركز الأول في جادةثون حائل، والثاني في هاكاثون طيف لينك.</p>
           </li>
         </ul>
+      </div>
+    </section>
+
+    <section id="news" class="section news">
+      <div class="section-inner">
+        <header class="section-head news-head">
+          <div>
+            <h2 data-i18n="news_title">آخر أخبارنا</h2>
+            <p class="section-lead" data-i18n="news_lead">مختارات من آخر ما نشرناه على X ولينكدإن.</p>
+          </div>
+          <div class="news-controls">
+            <button type="button" class="news-nav" data-step="-1" aria-controls="news-track" aria-label="المنشور السابق" title="المنشور السابق" data-i18n-aria="news_prev" data-i18n-title="news_prev">
+              <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+            </button>
+            <button type="button" class="news-nav" data-step="1" aria-controls="news-track" aria-label="المنشور التالي" title="المنشور التالي" data-i18n-aria="news_next" data-i18n-title="news_next">
+              <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+            </button>
+          </div>
+        </header>
+        <div class="news-slider">
+          <!--
+            المنشورات المعروضة: لكل منشور بطاقة، ورابطه في data-post وفي رابط «اقرأ» أسفل البطاقة.
+            لتغيير منشور أو إضافة منشور: انسخي رابطه من X أو لينكدإن والصقيه في المكانين (ويمكن حذف ما بعد علامة ?).
+            data-platform يحدد المنصة: x أو linkedin. يمكن إضافة أي عدد من البطاقات.
+          -->
+          <div class="news-track" id="news-track" tabindex="0" aria-label="آخر منشوراتنا" data-i18n-aria="news_track">
+            <article class="news-card news-post" data-platform="x" data-post="https://x.com/tuwaiqfalcons/status/2134265796868092175">
+              <div class="news-embed"></div>
+              <div class="news-fallback" hidden>
+                <p data-i18n="news_x_fallback">تعذّر عرض التغريدة هنا. افتحوها مباشرة على حسابنا.</p>
+                <a class="btn btn-ghost" href="https://x.com/tuwaiqfalcons" target="_blank" rel="noopener noreferrer">
+                  <svg><use href="#icon-x"></use></svg>
+                  <span data-i18n="news_x_cta">افتح حسابنا على X</span>
+                </a>
+              </div>
+              <footer class="news-card-foot">
+                <span class="news-icon" aria-hidden="true"><svg><use href="#icon-x"></use></svg></span>
+                <span class="news-platform" data-i18n="news_x">X</span>
+                <a class="news-open" href="https://x.com/tuwaiqfalcons/status/2134265796868092175" target="_blank" rel="noopener noreferrer">
+                  <span data-i18n="news_x_post">اقرأ التغريدة</span>
+                  <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+                </a>
+              </footer>
+            </article>
+            <article class="news-card news-post" data-platform="x" data-post="https://x.com/tuwaiqfalcons/status/2134262896330768762">
+              <div class="news-embed"></div>
+              <div class="news-fallback" hidden>
+                <p data-i18n="news_x_fallback">تعذّر عرض التغريدة هنا. افتحوها مباشرة على حسابنا.</p>
+                <a class="btn btn-ghost" href="https://x.com/tuwaiqfalcons" target="_blank" rel="noopener noreferrer">
+                  <svg><use href="#icon-x"></use></svg>
+                  <span data-i18n="news_x_cta">افتح حسابنا على X</span>
+                </a>
+              </div>
+              <footer class="news-card-foot">
+                <span class="news-icon" aria-hidden="true"><svg><use href="#icon-x"></use></svg></span>
+                <span class="news-platform" data-i18n="news_x">X</span>
+                <a class="news-open" href="https://x.com/tuwaiqfalcons/status/2134262896330768762" target="_blank" rel="noopener noreferrer">
+                  <span data-i18n="news_x_post">اقرأ التغريدة</span>
+                  <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+                </a>
+              </footer>
+            </article>
+            <article class="news-card news-post" data-platform="linkedin" data-post="https://www.linkedin.com/posts/aepaesaesaevaewaesabraepaesaezaeqaetaey-aedaeqaewaezabraefaewaeyaeq-share-7542331214964166657--eWE/">
+              <div class="news-embed"></div>
+              <div class="news-fallback" hidden>
+                <p data-i18n="news_li_fallback">اطّلعوا على آخر منشوراتنا وأخبار مشاريعنا في صفحة الفريق.</p>
+                <a class="btn btn-ghost" href="https://www.linkedin.com/company/falcons-tuwaiq/" target="_blank" rel="noopener noreferrer">
+                  <svg><use href="#icon-linkedin"></use></svg>
+                  <span data-i18n="news_li_cta">افتح صفحتنا على لينكدإن</span>
+                </a>
+              </div>
+              <footer class="news-card-foot">
+                <span class="news-icon" aria-hidden="true"><svg><use href="#icon-linkedin"></use></svg></span>
+                <span class="news-platform" data-i18n="news_linkedin">لينكدإن</span>
+                <a class="news-open" href="https://www.linkedin.com/posts/aepaesaesaevaewaesabraepaesaezaeqaetaey-aedaeqaewaezabraefaewaeyaeq-share-7542331214964166657--eWE/" target="_blank" rel="noopener noreferrer">
+                  <span data-i18n="news_li_open">اقرأ المنشور</span>
+                  <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+                </a>
+              </footer>
+            </article>
+            <article class="news-card news-post" data-platform="linkedin" data-post="https://www.linkedin.com/posts/%D8%A8%D9%81%D8%B6%D9%84-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D8%AD%D8%AA%D8%B6%D9%86%D8%A7-%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D9%8A%D9%86-ugcPost-7536890413656281088--LMJ/">
+              <div class="news-embed"></div>
+              <div class="news-fallback" hidden>
+                <p data-i18n="news_li_fallback">اطّلعوا على آخر منشوراتنا وأخبار مشاريعنا في صفحة الفريق.</p>
+                <a class="btn btn-ghost" href="https://www.linkedin.com/company/falcons-tuwaiq/" target="_blank" rel="noopener noreferrer">
+                  <svg><use href="#icon-linkedin"></use></svg>
+                  <span data-i18n="news_li_cta">افتح صفحتنا على لينكدإن</span>
+                </a>
+              </div>
+              <footer class="news-card-foot">
+                <span class="news-icon" aria-hidden="true"><svg><use href="#icon-linkedin"></use></svg></span>
+                <span class="news-platform" data-i18n="news_linkedin">لينكدإن</span>
+                <a class="news-open" href="https://www.linkedin.com/posts/%D8%A8%D9%81%D8%B6%D9%84-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D8%AD%D8%AA%D8%B6%D9%86%D8%A7-%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D9%8A%D9%86-ugcPost-7536890413656281088--LMJ/" target="_blank" rel="noopener noreferrer">
+                  <span data-i18n="news_li_open">اقرأ المنشور</span>
+                  <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -614,106 +714,6 @@
       </div>
     </section>
 
-    <section id="news" class="section news">
-      <div class="section-inner">
-        <header class="section-head news-head">
-          <div>
-            <h2 data-i18n="news_title">آخر أخبارنا</h2>
-            <p class="section-lead" data-i18n="news_lead">مختارات من آخر ما نشرناه على X ولينكدإن.</p>
-          </div>
-          <div class="news-controls">
-            <button type="button" class="news-nav" data-step="-1" aria-controls="news-track" aria-label="المنشور السابق" title="المنشور السابق" data-i18n-aria="news_prev" data-i18n-title="news_prev">
-              <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
-            </button>
-            <button type="button" class="news-nav" data-step="1" aria-controls="news-track" aria-label="المنشور التالي" title="المنشور التالي" data-i18n-aria="news_next" data-i18n-title="news_next">
-              <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
-            </button>
-          </div>
-        </header>
-        <div class="news-slider">
-          <!--
-            المنشورات المعروضة: لكل منشور بطاقة، ورابطه في data-post وفي رابط «اقرأ» أسفل البطاقة.
-            لتغيير منشور أو إضافة منشور: انسخي رابطه من X أو لينكدإن والصقيه في المكانين (ويمكن حذف ما بعد علامة ?).
-            data-platform يحدد المنصة: x أو linkedin. يمكن إضافة أي عدد من البطاقات.
-          -->
-          <div class="news-track" id="news-track" tabindex="0" aria-label="آخر منشوراتنا" data-i18n-aria="news_track">
-            <article class="news-card news-post" data-platform="x" data-post="https://x.com/tuwaiqfalcons/status/2134265796868092175">
-              <div class="news-embed"></div>
-              <div class="news-fallback" hidden>
-                <p data-i18n="news_x_fallback">تعذّر عرض التغريدة هنا. افتحوها مباشرة على حسابنا.</p>
-                <a class="btn btn-ghost" href="https://x.com/tuwaiqfalcons" target="_blank" rel="noopener noreferrer">
-                  <svg><use href="#icon-x"></use></svg>
-                  <span data-i18n="news_x_cta">افتح حسابنا على X</span>
-                </a>
-              </div>
-              <footer class="news-card-foot">
-                <span class="news-icon" aria-hidden="true"><svg><use href="#icon-x"></use></svg></span>
-                <span class="news-platform" data-i18n="news_x">X</span>
-                <a class="news-open" href="https://x.com/tuwaiqfalcons/status/2134265796868092175" target="_blank" rel="noopener noreferrer">
-                  <span data-i18n="news_x_post">اقرأ التغريدة</span>
-                  <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
-                </a>
-              </footer>
-            </article>
-            <article class="news-card news-post" data-platform="x" data-post="https://x.com/tuwaiqfalcons/status/2134262896330768762">
-              <div class="news-embed"></div>
-              <div class="news-fallback" hidden>
-                <p data-i18n="news_x_fallback">تعذّر عرض التغريدة هنا. افتحوها مباشرة على حسابنا.</p>
-                <a class="btn btn-ghost" href="https://x.com/tuwaiqfalcons" target="_blank" rel="noopener noreferrer">
-                  <svg><use href="#icon-x"></use></svg>
-                  <span data-i18n="news_x_cta">افتح حسابنا على X</span>
-                </a>
-              </div>
-              <footer class="news-card-foot">
-                <span class="news-icon" aria-hidden="true"><svg><use href="#icon-x"></use></svg></span>
-                <span class="news-platform" data-i18n="news_x">X</span>
-                <a class="news-open" href="https://x.com/tuwaiqfalcons/status/2134262896330768762" target="_blank" rel="noopener noreferrer">
-                  <span data-i18n="news_x_post">اقرأ التغريدة</span>
-                  <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
-                </a>
-              </footer>
-            </article>
-            <article class="news-card news-post" data-platform="linkedin" data-post="https://www.linkedin.com/posts/aepaesaesaevaewaesabraepaesaezaeqaetaey-aedaeqaewaezabraefaewaeyaeq-share-7542331214964166657--eWE/">
-              <div class="news-embed"></div>
-              <div class="news-fallback" hidden>
-                <p data-i18n="news_li_fallback">اطّلعوا على آخر منشوراتنا وأخبار مشاريعنا في صفحة الفريق.</p>
-                <a class="btn btn-ghost" href="https://www.linkedin.com/company/falcons-tuwaiq/" target="_blank" rel="noopener noreferrer">
-                  <svg><use href="#icon-linkedin"></use></svg>
-                  <span data-i18n="news_li_cta">افتح صفحتنا على لينكدإن</span>
-                </a>
-              </div>
-              <footer class="news-card-foot">
-                <span class="news-icon" aria-hidden="true"><svg><use href="#icon-linkedin"></use></svg></span>
-                <span class="news-platform" data-i18n="news_linkedin">لينكدإن</span>
-                <a class="news-open" href="https://www.linkedin.com/posts/aepaesaesaevaewaesabraepaesaezaeqaetaey-aedaeqaewaezabraefaewaeyaeq-share-7542331214964166657--eWE/" target="_blank" rel="noopener noreferrer">
-                  <span data-i18n="news_li_open">اقرأ المنشور</span>
-                  <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
-                </a>
-              </footer>
-            </article>
-            <article class="news-card news-post" data-platform="linkedin" data-post="https://www.linkedin.com/posts/%D8%A8%D9%81%D8%B6%D9%84-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D8%AD%D8%AA%D8%B6%D9%86%D8%A7-%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D9%8A%D9%86-ugcPost-7536890413656281088--LMJ/">
-              <div class="news-embed"></div>
-              <div class="news-fallback" hidden>
-                <p data-i18n="news_li_fallback">اطّلعوا على آخر منشوراتنا وأخبار مشاريعنا في صفحة الفريق.</p>
-                <a class="btn btn-ghost" href="https://www.linkedin.com/company/falcons-tuwaiq/" target="_blank" rel="noopener noreferrer">
-                  <svg><use href="#icon-linkedin"></use></svg>
-                  <span data-i18n="news_li_cta">افتح صفحتنا على لينكدإن</span>
-                </a>
-              </div>
-              <footer class="news-card-foot">
-                <span class="news-icon" aria-hidden="true"><svg><use href="#icon-linkedin"></use></svg></span>
-                <span class="news-platform" data-i18n="news_linkedin">لينكدإن</span>
-                <a class="news-open" href="https://www.linkedin.com/posts/%D8%A8%D9%81%D8%B6%D9%84-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D8%AD%D8%AA%D8%B6%D9%86%D8%A7-%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D9%8A%D9%86-ugcPost-7536890413656281088--LMJ/" target="_blank" rel="noopener noreferrer">
-                  <span data-i18n="news_li_open">اقرأ المنشور</span>
-                  <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
-                </a>
-              </footer>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section id="contact" class="section contact">
       <div class="section-inner contact-grid">
         <div class="pitch" id="partnerships">
@@ -783,10 +783,10 @@
         <h2 data-i18n="footer_links">روابط سريعة</h2>
         <ul>
           <li><a href="#about" data-i18n="nav_about">من نحن</a></li>
+          <li><a href="#news" data-i18n="nav_news">آخر أخبارنا</a></li>
           <li><a href="#services" data-i18n="nav_services">خدماتنا</a></li>
           <li><a href="#achievements" data-i18n="nav_achievements">إنجازاتنا</a></li>
           <li><a href="#members" data-i18n="nav_members">الأعضاء</a></li>
-          <li><a href="#news" data-i18n="nav_news">آخر أخبارنا</a></li>
           <li><a href="#contact" data-i18n="nav_contact">تواصل معنا</a></li>
         </ul>
       </nav>
