@@ -6,9 +6,6 @@
 //   node scripts/invite.mjs munira --remote --base=https://<your-domain>
 import { createHash, randomBytes } from "node:crypto";
 import { execFileSync } from "node:child_process";
-import { mkdtempSync, writeFileSync, rmSync } from "node:fs";
-import { tmpdir } from "node:os";
-import { join } from "node:path";
 
 const args = process.argv.slice(2);
 const slug = args.find((a) => !a.startsWith("--"));
@@ -23,34 +20,26 @@ if (!slug || !/^[a-z0-9-]{1,40}$/.test(slug)) {
 const token = randomBytes(32).toString("hex");
 const hash = createHash("sha256").update(token).digest("hex");
 const expires = Date.now() + 7 * 86400000;
-// SQL goes through files: on Windows npx runs in a shell that would split a
-// --command argument at its spaces.
-const dir = mkdtempSync(join(tmpdir(), "suqoor-invite-"));
-const run = (name, sql) => {
-  const file = join(dir, name);
-  writeFileSync(file, sql);
-  const shell = process.platform === "win32";
-  const fileArg = shell ? `--file="${file}"` : `--file=${file}`;
-  const out = execFileSync("npx", ["wrangler", "d1", "execute", "suqoor-visits", where, "--json", fileArg], {
+// On Windows npx runs in a shell that splits arguments at spaces, so each
+// argument is quoted there. The SQL holds only single quotes, hex and digits.
+const shell = process.platform === "win32";
+const run = (sql) => {
+  const arg = shell ? `--command="${sql}"` : `--command=${sql}`;
+  const out = execFileSync("npx", ["wrangler", "d1", "execute", "suqoor-visits", where, "--json", arg], {
     encoding: "utf8",
     shell,
     stdio: ["ignore", "pipe", "inherit"],
   });
-  return JSON.parse(out);
+  // Wrangler may print progress lines before the JSON result.
+  const start = out.search(/^\[/m);
+  return JSON.parse(start >= 0 ? out.slice(start) : out);
 };
 
-try {
-  run(
-    "write.sql",
-    `DELETE FROM invites WHERE slug = '${slug}';\n` +
-      `INSERT INTO invites (token_hash, slug, expires_at) SELECT '${hash}', slug, ${expires} FROM members WHERE slug = '${slug}';\n`
-  );
-  const check = run("check.sql", `SELECT COUNT(*) AS made FROM invites WHERE token_hash = '${hash}';\n`);
-  if (!check.at(-1)?.results?.[0]?.made) {
-    console.error(`No member called "${slug}". Check the slug in schema-members.sql.`);
-    process.exit(1);
-  }
-} finally {
-  rmSync(dir, { recursive: true, force: true });
+run(`DELETE FROM invites WHERE slug = '${slug}'`);
+run(`INSERT INTO invites (token_hash, slug, expires_at) SELECT '${hash}', slug, ${expires} FROM members WHERE slug = '${slug}'`);
+const check = run(`SELECT COUNT(*) AS made FROM invites WHERE token_hash = '${hash}'`);
+if (!check.at(-1)?.results?.[0]?.made) {
+  console.error(`No member called "${slug}". Check the slug in schema-members.sql.`);
+  process.exit(1);
 }
 console.log(`Link for ${slug} (valid 7 days, works once):\n${base}/team/?token=${token}`);
