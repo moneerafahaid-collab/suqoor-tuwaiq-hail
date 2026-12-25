@@ -6,8 +6,8 @@ const LANG_KEY = "suqoor-lang";
 const I18N = {
   ar: {
     dir: "rtl",
-    title: "صقور طويق حائل",
-    description: "صقور طويق حائل — فريق تقني نسائي سعودي يقدّم خدمات تطوير المواقع والأنظمة والأردوينو وتحليل البيانات ومؤشرات الأداء.",
+    title: "صقور طويق | فريق صقور طويق حائل — Tuwaiq Falcons",
+    description: "فريق صقور طويق (Tuwaiq Falcons) من حائل — فريق تقني نسائي سعودي يقدّم خدمات تطوير المواقع والأنظمة والأردوينو وتحليل البيانات ومؤشرات الأداء.",
     lang_code: "EN",
     lang_label: "Switch to English",
     brand: "صقور طويق",
@@ -109,7 +109,7 @@ const I18N = {
     partnerships_lead:
       "يفتح فريق صقور طويق حائل النسائية أبوابها للشراكات والتعاونات المثمرة مع الجهات والمؤسسات والمبادرات، إيمانًا منا بأن الابتكار يبدأ بتكامل الأفكار، وأن العمل المشترك يصنع فرصًا أكبر وأثرًا أبقى. نرحّب بكل شراكة تجمعنا على الطموح، وتحوّل الأفكار إلى إنجازات.",
     hero_label: "مقدمة الفريق",
-    logo_alt: "شعار صقور طويق حائل",
+    logo_alt: "شعار فريق صقور طويق حائل — Tuwaiq Falcons",
     hero_title: "نحلق فوق القمم",
     hero_lede:
       "في فريق صقور طويق نؤمن بأنه لا حدود للشغف لتحقيقه وأستلهامنا من طموح وطننا الذي لا يرضى إلا بالقمة ونبتكر اليوم لنبني حلول الغد ونحاط بالطاقات الواعدة لنصنع أثراً حقيقياً يلامس عنان السماء.",
@@ -207,8 +207,8 @@ const I18N = {
   },
   en: {
     dir: "ltr",
-    title: "Tuwaiq Falcons Hail",
-    description: "Tuwaiq Falcons Hail — an all-Saudi women's tech team offering web, systems, Arduino, data analysis and KPI services.",
+    title: "Tuwaiq Falcons | صقور طويق — Women's Tech Team, Hail",
+    description: "Tuwaiq Falcons (صقور طويق) from Hail — an all-Saudi women's tech team offering web, systems, Arduino, data analysis and KPI services.",
     lang_code: "ع",
     lang_label: "التبديل إلى العربية",
     brand: "Tuwaiq Falcons",
@@ -310,7 +310,7 @@ const I18N = {
     partnerships_lead:
       "The Tuwaiq Falcons Hail women's team opens its doors to fruitful partnerships and collaborations with organizations, institutions, and initiatives. We believe innovation begins when ideas come together, and that working jointly creates greater opportunities and a more lasting impact. We welcome every partnership that unites us around ambition and turns ideas into achievements.",
     hero_label: "Team introduction",
-    logo_alt: "Tuwaiq Falcons Hail logo",
+    logo_alt: "Tuwaiq Falcons (صقور طويق) Hail logo",
     hero_title: "We soar above the peaks",
     hero_lede:
       "At Tuwaiq Falcons, we believe passion has no limits. We draw inspiration from our nation's ambition that settles for nothing less than the summit. We innovate today to build tomorrow's solutions, and we surround ourselves with promising talent to create a real impact that reaches the sky.",
